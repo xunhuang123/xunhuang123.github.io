@@ -17,41 +17,96 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-# 👨‍💻 About Me
-I am currently a undergraduate student at **Nanjing University of Science and Technology (NJUST)**. Since June 2025, I have been serving as a **Remote Research Intern** at **Nanyang Technological University (NTU)**, where I am privileged to work with [Dr. Xiaojun Jia](https://jiaxiaojunqaq.github.io/). My academic journey is driven by a commitment to building robust and secure AI systems.
+# 👋 About Me
 
-My research interests are primarily in the field of **AI Security**, with a particular focus on:
-* **LLM and Agent Security**: Including jailbreaking attacks on LLMs, adversarial prompt optimization, defensive alignment, security of LLM-based agents against Indirect Prompt Injection (IPI), and so on.
-* **AI for Security**: intrusion detection syetem (IDS)…
+I received my B.Eng. degree in Data Science and Big Data Technology from **Nanjing University of Science and Technology (NJUST)** in June 2026 (GPA: 89.11/100, Top 5%). Currently, I am working as a Part-time Research Assistant at the **China-Singapore International Joint Research Institute (CSIJRI)** in Prof. Yang Liu's group, and conducting remote research on AI safety as an Independent Researcher supervised by [Dr. Xiaojun Jia](https://jiaxiaojunqaq.github.io/).
 
-I am also maintaining a broad interest in emerging frontiers of AI security and am open to exploring novel research directions.
+My research focuses on **AI Safety and Security**, with particular interests in:
+- **LLM & MLLM Safety:** Adversarial robustness, jailbreak attacks and defenses, and visual/semantic reliability in multimodal large language models.
+- **Autonomous Agent Security:** Indirect prompt injection (IPI) defenses, safety evaluation, and reliable multi-step tool execution.
+- **Network & System Security:** Lightweight semantic packet-level intrusion detection systems (IDS).
 
-**📣 Currently, I am actively seeking Ph.D. opportunities starting in 2026 to further explore the frontiers of AI Safety and trustworthy machine learning. 🥺**
+I am actively seeking **Ph.D. opportunities** in AI Safety, Trustworthy Machine Learning, and LLM/Agent Security. Please feel free to reach out via email if you are interested in potential research collaborations or Ph.D. openings!
 
-**📌 Here is my [CV](https://drive.google.com/file/d/1s2cnRghk372uyd1BXzyVlClbXLq2cC8Q/view?usp=sharing) for your reference, last updated in Feb. 2026. 🤩**
+---
 
+<span class='anchor' id='-news'></span>
 
 # 🔥 News
-- *2026.01*: &nbsp;🎉🎉 Our paper "**CC-BOS**: Jailbreak Optimization Framework for LLMs under Classical Chinese Contexts" is accepted to **ICLR 2026**!
-- *2025.08*: &nbsp;🏆 Won the **Excellence Award** in the National College Student Information Security Contest (Works Contest).
-- *2025.06*: &nbsp;🌟 I joined **Nanyang Technological University (NTU)** as a Remote Research Intern, supervised by [Dr. Xiaojun Jia](https://jiaxiaojunqaq.github.io/).
+- *2026.07*: Joined the **China-Singapore International Joint Research Institute (CSIJRI)** as a Part-time Research Assistant (Prof. Yang Liu's Group).
+- *2026.06*: Graduated from **Nanjing University of Science and Technology (NJUST)** with a B.Eng. degree!
+- *2026.01*: One first-author paper (**CC-BOS**) has been accepted to **ICLR 2026**!
+- *2025.08*: Released our preprint **BERTector** on arXiv.
 
-# 📝 Publications 
+---
 
-- **CC-BOS: Jailbreak Optimization Framework for LLMs under Classical Chinese Contexts**, **Xun Huang**(first author) et al. **ICLR 2026**.[[Paper](https://openreview.net/forum?id=O7fxz7D6vf)][[Code](https://github.com/xunhuang123/OBSCURE-BUT-EFFECTIVE-CLASSICAL-CHINESE-JAILBREAK-PROMPT-OPTIMIZATION-VIA-BIO-INSPIREDSEARCH)]
-- **Securing LLM Agents against IPI via Dynamic Auditing and Observation Sanitization**, **Xun Huang**(first author), et al.
-- **ECIDS: A Lightweight Semantic Packet-Level Intrusion Detection System for UAVs**, **Xun Huang**, et al. Manuscript in preparation.
-- **BERTector: LLM-based Intrusion Detection System**, **Xun Huang** (Co-first author), et al.[[Paper](https://arxiv.org/pdf/2508.10327)][[Code](https://github.com/ALIENHHY/BERTector)]
+<span class='anchor' id='-publications'></span>
 
-# 🎖 Honors and Awards
-- *2025.08* Excellence Award, National College Student Information Security Contest.
-- *2024.09* **Shuangli Scholarship** (Top 3%), NJUST.
-- *2024.11* Merit Student, NJUST.
-- *2024.03* Second Prize, National University Mathematics Competition, Jiangsu Province.
-- *2023.06* Second Prize, "TIPDM CUP" Data Mining Challenge, Jiangsu Province.
+# 📝 Publications
 
-# 📖 Educations
-- *2022.09 - Present*, **B.Eng in Data Science and Big Data Technology**, Nanjing University of Science and Technology (NJUST). (GPA: **89.32/100**, Rank: **Top 5%**; IELTS: **6.5**)
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026</div><img src='images/ccbos.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
 
-# 💻 Internships
-- *2025.06 - Present*, **Remote Research Intern**, Nanyang Technological University (NTU). Supervised by [Dr.Xiaojun Jia](https://xiaojunjia.github.io/).
+**CC-BOS: Classical Chinese Jailbreak Prompt Optimization via Bio-Inspired Search**  
+**Xun Huang**, et al. *(Please verify exact co-author order from your published ICLR 2026 camera-ready version)*  
+*The Fourteenth International Conference on Learning Representations (**ICLR 2026**)*  
+[[Paper]](https://openreview.net/) [[Code]](https://github.com/xunhuang123)
+
+- Investigated linguistic-cultural vulnerabilities in LLMs by formulating Classical Chinese jailbreak prompt optimization as a bio-inspired search problem.
+- Demonstrated significant attack transferability across state-of-the-art aligned LLMs, highlighting the need for culturally and linguistically inclusive safety alignment.
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2025</div><img src='images/bertector.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**BERTector: A Lightweight Semantic Intrusion Detection System**  
+**Xun Huang**, et al.  
+*arXiv preprint arXiv:2508.10327, 2025*  
+[[Paper]](https://arxiv.org/abs/2508.10327) [[Code]](https://github.com/xunhuang123)
+
+- Developed a BERT-based network intrusion detection framework incorporating a structure-preserving **NSS-Tokenizer** to capture semantic patterns in continuous network traffic.
+- Leveraged Low-Rank Adaptation (**LoRA**) to substantially reduce trainable parameters and inference overhead for practical deployment.
+</div>
+</div>
+
+---
+
+<span class='anchor' id='-experiences'></span>
+
+# 🔬 Research Experiences
+
+- **China-Singapore International Joint Research Institute (CSIJRI)**, *Jul. 2026 – Present*  
+  *Part-time Research Assistant (Prof. Yang Liu's Group)*  
+  - Conducting research on AI safety and security for large language models and multimodal systems.
+
+- **Remote Research Collaboration with NTU**, *Jun. 2025 – Present*  
+  *Independent Researcher (Remote, supervised by [Dr. Xiaojun Jia](https://jiaxiaojunqaq.github.io/))*  
+  - Conducting remote research on AI safety, focusing on adversarial robustness, jailbreak attacks, and defense mechanisms across LLMs and MLLMs.
+  - Investigating autonomous agent security, focusing on indirect prompt injection defenses, safety evaluation, and reliable tool execution.
+
+---
+
+<span class='anchor' id='-educations'></span>
+
+# 🎓 Educations
+
+- **Nanjing University of Science and Technology (NJUST)**, *Sep. 2022 – Jun. 2026*  
+  - B.Eng. in Data Science and Big Data Technology  
+  - **GPA:** 89.11 / 100 (Top 5%)
+
+---
+
+<span class='anchor' id='-honors-and-awards'></span>
+
+# 🏅 Honors and Awards
+
+- **Second-Class Excellent Student Scholarship**, NJUST (Top 10%)
+- **Third Prize, Outstanding Student Scholarship**, NJUST (Top 15%)
+- **Merit Student**, NJUST
+
+---
+
+<div align="center" style="font-size: 0.9em; color: gray;">
+  Last updated: December 2026
+</div>
