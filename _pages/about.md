@@ -101,7 +101,6 @@ I am actively seeking **Ph.D. opportunities** in AI Safety, Trustworthy Machine 
 
 # 🏅 Honors and Awards
 
-- **Excellence Award**, Works Contest of the National College Student Information Security Contest (*Aug. 2025*)
 - **Second Prize**, National University Mathematics Competition, Jiangsu Province (*Jan. 2024*)
 - **Second Prize**, "TIPDM CUP" Data Mining Challenge, Jiangsu Province (*Jun. 2023*)
 - **Second-Class Excellent Student Scholarship**, NJUST (Top 10%)
