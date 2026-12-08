@@ -44,7 +44,7 @@ I am actively seeking **Ph.D. opportunities** in AI Safety, Trustworthy Machine 
 
 # 📝 Publications
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026</div><img src='images/ccbos.png' alt="CC-BOS Framework" width="100%"></div></div>
+
 <div class='paper-box-text' markdown="1">
 
 **Obscure but Effective: Classical Chinese Jailbreak Prompt Optimization via Bio-Inspired Search**  
@@ -57,13 +57,12 @@ I am actively seeking **Ph.D. opportunities** in AI Safety, Trustworthy Machine 
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2025</div><img src='images/bertector.png' alt="BERTector Framework" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **BERTector: An Intrusion Detection Framework Constructed via Joint-dataset Learning Based on Language Model**  
 Haoyang Hu, **Xun Huang**, Chenyu Wu, Shiwen Liu, Zhichao Lian, Shuangquan Zhang  
 *arXiv preprint arXiv:2508.10327, 2025*  
-[[Paper]](https://arxiv.org/abs/2508.10327) [[Code]](https://github.com/xunhuang123)
+[[Paper]](https://arxiv.org/abs/2508.10327) [[Code]](https://github.com/ALIENHHY/BERTector)
 
 - Proposed a joint-dataset learning intrusion detection framework based on BERT, integrating **NSS-Tokenizer** for traffic-aware semantic tokenization and hybrid dataset supervised fine-tuning.
 - Leveraged Low-Rank Adaptation (**LoRA**) to improve fine-tuning efficiency and model generalizability across heterogeneous network traffic environments.
