@@ -50,7 +50,7 @@ I am actively seeking **Ph.D. opportunities** in AI Safety, Trustworthy Machine 
 **Obscure but Effective: Classical Chinese Jailbreak Prompt Optimization via Bio-Inspired Search**  
 **Xun Huang**, Simeng Qin, Xiaoshuang Jia, Ranjie Duan, Huanqian Yan, Zhitao Zeng, Fei Yang, Yang Liu, Xiaojun Jia  
 *The Fourteenth International Conference on Learning Representations (**ICLR 2026**)*  
-[[Paper]](https://openreview.net/) [[Code]](https://github.com/xunhuang123)
+[[Paper]](https://openreview.net/forum?id=O7fxz7D6vf) [[Code]](https://github.com/xunhuang123/CC-BOS)
 
 - Investigated linguistic-cultural vulnerabilities in LLMs by formulating Classical Chinese jailbreak prompt optimization as a bio-inspired search problem.
 - Demonstrated significant attack transferability across state-of-the-art aligned LLMs, highlighting the need for culturally and linguistically inclusive safety alignment.
@@ -60,15 +60,16 @@ I am actively seeking **Ph.D. opportunities** in AI Safety, Trustworthy Machine 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2025</div><img src='images/bertector.png' alt="BERTector Framework" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-**BERTector: A Lightweight Semantic Intrusion Detection System**  
-**Xun Huang**, et al.  
+**BERTector: An Intrusion Detection Framework Constructed via Joint-dataset Learning Based on Language Model**  
+Haoyang Hu, **Xun Huang**, Chenyu Wu, Shiwen Liu, Zhichao Lian, Shuangquan Zhang  
 *arXiv preprint arXiv:2508.10327, 2025*  
 [[Paper]](https://arxiv.org/abs/2508.10327) [[Code]](https://github.com/xunhuang123)
 
-- Developed a BERT-based network intrusion detection framework incorporating a structure-preserving **NSS-Tokenizer** to capture semantic patterns in continuous network traffic.
-- Leveraged Low-Rank Adaptation (**LoRA**) to substantially reduce trainable parameters and inference overhead for practical deployment.
+- Proposed a joint-dataset learning intrusion detection framework based on BERT, integrating **NSS-Tokenizer** for traffic-aware semantic tokenization and hybrid dataset supervised fine-tuning.
+- Leveraged Low-Rank Adaptation (**LoRA**) to improve fine-tuning efficiency and model generalizability across heterogeneous network traffic environments.
 </div>
 </div>
+
 
 ---
 
