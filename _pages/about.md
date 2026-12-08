@@ -44,7 +44,6 @@ I am actively seeking **Ph.D. opportunities** in AI Safety, Trustworthy Machine 
 
 # 📝 Publications
 
-
 <div class='paper-box-text' markdown="1">
 
 **Obscure but Effective: Classical Chinese Jailbreak Prompt Optimization via Bio-Inspired Search**  
@@ -54,7 +53,6 @@ I am actively seeking **Ph.D. opportunities** in AI Safety, Trustworthy Machine 
 
 - Investigated linguistic-cultural vulnerabilities in LLMs by formulating Classical Chinese jailbreak prompt optimization as a bio-inspired search problem.
 - Demonstrated significant attack transferability across state-of-the-art aligned LLMs, highlighting the need for culturally and linguistically inclusive safety alignment.
-</div>
 </div>
 
 <div class='paper-box-text' markdown="1">
@@ -67,8 +65,6 @@ Haoyang Hu, **Xun Huang**, Chenyu Wu, Shiwen Liu, Zhichao Lian, Shuangquan Zhang
 - Proposed a joint-dataset learning intrusion detection framework based on BERT, integrating **NSS-Tokenizer** for traffic-aware semantic tokenization and hybrid dataset supervised fine-tuning.
 - Leveraged Low-Rank Adaptation (**LoRA**) to improve fine-tuning efficiency and model generalizability across heterogeneous network traffic environments.
 </div>
-</div>
-
 
 ---
 
